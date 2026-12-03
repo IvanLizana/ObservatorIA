@@ -15,9 +15,9 @@
 ---
 
 <a name="-español-documentación-oficial"></a>
-# 🔭 ObservatorIA - Habla con tu observatorio (v0.6.4 beta)
+# 🔭 ObservatorIA - Habla con tu observatorio (v0.6.6)
 
-![Versión](https://img.shields.io/badge/Versión-v0.6.4_beta-orange)
+![Versión](https://img.shields.io/badge/Versión-v0.6.6-brightgreen)
 ![Plataforma](https://img.shields.io/badge/Plataforma-Windows_10%2F11_x64-blue)
 ![Funciona con](https://img.shields.io/badge/Funciona_con-N.I.N.A._·_PHD2_·_ASCOM-cyan)
 ![Idiomas](https://img.shields.io/badge/Idiomas-ES_EN-orange)
@@ -28,14 +28,16 @@
   <p><em>Tú preguntas en lenguaje normal; ObservatorIA consulta N.I.N.A., PHD2 y tus equipos ASCOM. Nada se mueve sin que lo aceptes en una ventana.</em></p>
 
   <a href="https://github.com/IvanLizana/ObservatorIA/releases">
-    <img src="https://img.shields.io/badge/DESCARGAR_INSTALADOR_v0.6.4_BETA-Clic_Aquí-success?style=for-the-badge&logo=windows&logoColor=white" alt="Descargar el instalador" />
+    <img src="https://img.shields.io/badge/DESCARGAR_INSTALADOR_v0.6.6-Clic_Aquí-success?style=for-the-badge&logo=windows&logoColor=white" alt="Descargar el instalador" />
   </a>
   &nbsp;
-  <img src="https://img.shields.io/badge/MANUAL_DE_USUARIO-En_preparación-informational?style=for-the-badge" alt="Manual de usuario en preparación" />
+  <a href="https://github.com/IvanLizana/ObservatorIA/releases/latest/download/Manual_ObservatorIA.pdf">
+    <img src="https://img.shields.io/badge/MANUAL_DE_USUARIO-PDF-informational?style=for-the-badge" alt="Descargar el manual de usuario en PDF" />
+  </a>
 </div>
 
-> # ⚠️ ESTA ES UNA VERSIÓN BETA
-> * Puede tener fallos. Hasta ahora se probó en **un solo observatorio** y con simuladores.
+> # ⚠️ ANTES DE USARLO
+> * Se probó en un observatorio real y con simuladores, pero cada observatorio es distinto: pruébalo de día antes de confiar en él de noche.
 > * **No es un sistema de seguridad** y no lo reemplaza. Para una urgencia usa el control propio de tu observatorio o N.I.N.A.
 > * Todas las acciones vienen **apagadas**. Enciéndelas de a una, de día y vigilando el equipo.
 > * Se entrega **tal cual, sin garantía** (licencia MIT): se usa bajo tu responsabilidad.
@@ -43,7 +45,7 @@
 > # 📋 REQUISITOS
 > 1.  **Windows 10 (1809 o posterior) u 11, de 64 bits.**
 > 2.  **[N.I.N.A.](https://nighttime-imaging.eu/) 3.2 o posterior**, con el complemento **Advanced API 2.2.15.x**.
-> 3.  **[Claude Desktop](https://claude.ai/download)** con tu cuenta de Claude.
+> 3.  **[Claude Desktop](https://claude.ai/download)** con tu cuenta de Claude, o **[Antigravity](https://antigravity.google)** de Google.
 > 4.  *Opcionales:* **[PHD2](https://openphdguiding.org/)**, **[ASCOM Platform 7](https://ascom-standards.org/)**, cúpula o techo, estación meteorológica, monitor de seguridad, interruptores, tapa y panel.
 >
 > *Nada de esto viene incluido.*
@@ -88,11 +90,11 @@ Funciona con lo que tengas. Si no tienes cúpula, estación o monitor de segurid
 
 El instalador **no pide permisos de administrador** y se instala en tu carpeta de usuario.
 
-1.  **Descargar:** ve a **[Releases](../../releases)** y baja `ObservatorIA_Setup_0.6.4.exe`.
+1.  **Descargar:** ve a **[Releases](../../releases)** y baja `ObservatorIA_Setup_0.6.6.exe`.
 2.  **Instalar:** ejecútalo, lee el aviso, acepta la licencia y abre la pantalla de configuración.
 3.  **Configurar:** la pantalla muestra qué se tomó de N.I.N.A., qué se dedujo y qué falta. Completa y guarda.
 4.  **Iniciar:** pulsa **Iniciar** para arrancar el agente.
-5.  **Conectar con Claude:** registra **astro2** desde la pantalla y reinicia Claude Desktop por completo.
+5.  **Conectar con tu asistente:** pulsa **Registrar en Claude Desktop…** o **Registrar en Antigravity…** en la pantalla y reinicia ese programa por completo.
 6.  **Probar:** en una conversación nueva, pide *"con astro2, dame astro_info"*.
 
 > **⚠️ Nota sobre Windows Defender / SmartScreen:**
@@ -121,9 +123,9 @@ El instalador **no pide permisos de administrador** y se instala en tu carpeta d
 ---
 
 <a name="-english-official-documentation"></a>
-# 🔭 ObservatorIA - Talk to your observatory (v0.6.4 beta)
+# 🔭 ObservatorIA - Talk to your observatory (v0.6.6)
 
-![Version](https://img.shields.io/badge/Version-v0.6.4_beta-orange)
+![Version](https://img.shields.io/badge/Version-v0.6.6-brightgreen)
 ![Platform](https://img.shields.io/badge/Platform-Windows_10%2F11_x64-blue)
 ![Works with](https://img.shields.io/badge/Works_with-N.I.N.A._·_PHD2_·_ASCOM-cyan)
 ![Languages](https://img.shields.io/badge/Languages-ES_EN-orange)
@@ -134,14 +136,16 @@ El instalador **no pide permisos de administrador** y se instala en tu carpeta d
   <p><em>You ask in plain language; ObservatorIA talks to N.I.N.A., PHD2 and your ASCOM devices. Nothing moves unless you accept it in a window.</em></p>
 
   <a href="https://github.com/IvanLizana/ObservatorIA/releases">
-    <img src="https://img.shields.io/badge/DOWNLOAD_INSTALLER_v0.6.4_BETA-Click_Here-success?style=for-the-badge&logo=windows&logoColor=white" alt="Download the installer" />
+    <img src="https://img.shields.io/badge/DOWNLOAD_INSTALLER_v0.6.6-Click_Here-success?style=for-the-badge&logo=windows&logoColor=white" alt="Download the installer" />
   </a>
   &nbsp;
-  <img src="https://img.shields.io/badge/USER_MANUAL-Coming_soon_(Spanish)-informational?style=for-the-badge" alt="User manual coming soon" />
+  <a href="https://github.com/IvanLizana/ObservatorIA/releases/latest/download/Manual_ObservatorIA.pdf">
+    <img src="https://img.shields.io/badge/USER_MANUAL-PDF_(Spanish)-informational?style=for-the-badge" alt="Download the user manual (Spanish, PDF)" />
+  </a>
 </div>
 
-> # ⚠️ THIS IS A BETA
-> * It may have bugs. So far it was tested at **one observatory** and with simulators.
+> # ⚠️ BEFORE YOU USE IT
+> * It was tested at a real observatory and with simulators, but every observatory is different: try it in daylight before relying on it at night.
 > * It is **not a safety system** and does not replace one. In an emergency use the control of your own observatory or N.I.N.A.
 > * Every action is **off** by default. Turn them on one by one, in daylight and watching the equipment.
 > * Provided **as is, without warranty** (MIT license): use it at your own risk.
@@ -149,7 +153,7 @@ El instalador **no pide permisos de administrador** y se instala en tu carpeta d
 > # 📋 REQUIREMENTS
 > 1.  **Windows 10 (1809 or later) or 11, 64-bit.**
 > 2.  **[N.I.N.A.](https://nighttime-imaging.eu/) 3.2 or later**, with the **Advanced API 2.2.15.x** plugin.
-> 3.  **[Claude Desktop](https://claude.ai/download)** with your Claude account.
+> 3.  **[Claude Desktop](https://claude.ai/download)** with your Claude account, or Google **[Antigravity](https://antigravity.google)**.
 > 4.  *Optional:* **[PHD2](https://openphdguiding.org/)**, **[ASCOM Platform 7](https://ascom-standards.org/)**, dome or roof, weather station, safety monitor, switches, cover and panel.
 >
 > *None of these is included.*
@@ -194,11 +198,11 @@ It works with what you have. Without a dome, weather station or safety monitor i
 
 The installer **does not need admin rights** and installs in your user folder.
 
-1.  **Download:** go to **[Releases](../../releases)** and get `ObservatorIA_Setup_0.6.4.exe`.
+1.  **Download:** go to **[Releases](../../releases)** and get `ObservatorIA_Setup_0.6.6.exe`.
 2.  **Install:** run it, read the notice, accept the license and open the settings screen.
 3.  **Configure:** the screen shows what came from N.I.N.A., what was deduced and what is missing. Complete and save.
 4.  **Start:** press **Start** to run the agent.
-5.  **Connect to Claude:** register **astro2** from the screen and fully restart Claude Desktop.
+5.  **Connect your assistant:** click **Register in Claude Desktop…** or **Register in Antigravity…** on the screen and fully restart that program.
 6.  **Try it:** in a new conversation ask *"with astro2, give me astro_info"*.
 
 > **⚠️ Note on Windows Defender / SmartScreen:**

@@ -15,7 +15,7 @@
 Primero deja el equipo seguro con su propio control y apaga las acciones. Después abre un issue con el título **«Equipo: …»**.
 
 ## Contar con qué equipo funciona
-Es una beta probada en un solo observatorio: saber qué monturas, cúpulas, interruptores y estaciones funcionan (o no) ayuda mucho.
+Cada observatorio es distinto: saber qué monturas, cúpulas, interruptores y estaciones funcionan (o no) ayuda mucho.
 
 ## Proponer una mejora
 Abre un issue con la plantilla **«Proponer una mejora»**: qué te gustaría poder hacer y para qué.
